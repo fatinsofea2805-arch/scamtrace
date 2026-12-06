@@ -1,0 +1,13 @@
+# secrets - never upload (paste them into Streamlit Cloud "Secrets" instead)
+.streamlit/secrets.toml
+
+# user databases (accounts + scan history)
+*.db
+
+# big training dataset (>25 MB) - not needed to run the app; keep it on your laptop
+data/processed/modelling_dataset.csv
+
+# helper / cache files
+test_email.py
+__pycache__/
+*.pyc

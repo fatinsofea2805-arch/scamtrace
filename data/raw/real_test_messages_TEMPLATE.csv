@@ -1,0 +1,2 @@
+message,category_id
+"Example only - delete this row. Put each real SMS here with its class id (0 = Legitimate, 1-14 = scam category in the order listed in README). Save as real_test_messages.csv",0

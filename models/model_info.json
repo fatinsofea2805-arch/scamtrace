@@ -1,0 +1,12 @@
+{
+  "model": "SVM",
+  "available_models": [
+    "Naive Bayes",
+    "SVM",
+    "Random Forest"
+  ],
+  "selection_rule": "highest mean of macro-F1 on the unseen-template test and the hand-written external test (seen-template scores ignored)",
+  "sklearn": "1.8.0",
+  "trained_at": "2026-11-29 01:26",
+  "training_messages": 195500
+}

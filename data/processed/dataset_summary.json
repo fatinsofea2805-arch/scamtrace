@@ -1,0 +1,77 @@
+{
+  "total_messages": 195500,
+  "distinct_after_cleaning": 195500,
+  "train_pool": 170000,
+  "unseen_test": 25500,
+  "real_train": 0,
+  "scam_messages": 161000,
+  "legitimate_messages": 34500,
+  "languages": {
+    "en": 102282,
+    "ms": 69247,
+    "mixed": 23971
+  },
+  "per_category": {
+    "Legitimate": {
+      "messages": 34500,
+      "distinct_clean": 34500
+    },
+    "Job / Part-Time Job Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Banking / Account Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Parcel / Delivery Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Prize / Lottery Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Investment Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Loan Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Government / Authority Impersonation": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Payment / Refund Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Online Shopping Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Account / Identity Verification Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Family / Friend Impersonation": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Charity / Donation Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Mobile / Telco Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    },
+    "Debt / Fine Scam": {
+      "messages": 11500,
+      "distinct_clean": 11500
+    }
+  },
+  "note": "Synthetic, template-composed data plus real_train rows from a public real SMS dataset (see README)."
+}

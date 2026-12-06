@@ -1,0 +1,4 @@
+setup,model,accuracy_external_deployed,scam_recall_external_deployed,false_alarm_rate_external_deployed
+v6 experiment (deployed refit),Naive Bayes,0.8421052631578947,0.9285714285714286,0.1333333333333333
+v6 experiment (deployed refit),SVM,0.8070175438596491,0.8333333333333334,0.0
+v6 experiment (deployed refit),Random Forest,0.8421052631578947,0.8333333333333334,0.0

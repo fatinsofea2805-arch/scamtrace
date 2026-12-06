@@ -1,0 +1,28 @@
+{
+  "source_repository": "https://github.com/Kaif-Anwar/Fraud-Detection-System-Roman-Urdu",
+  "source_archive_sha256": "b6161d0dab61a95929bd28a267c086dca78192368268ed83d0ff470f7363c827",
+  "source_rows": 35000,
+  "source_exact_unique_messages": 22804,
+  "source_duplicate_rows_removed": 12196,
+  "included_source_cleaned_csv_rows": 22804,
+  "english_deduplicated_rows": 21586,
+  "additional_unique_message_reduction_from_translation": 1218,
+  "source_rows_translated": 24347,
+  "source_rows_already_english": 10653,
+  "raw_labels": {
+    "legitimate": 28561,
+    "scam": 6439
+  },
+  "deduplicated_labels": {
+    "legitimate": 16992,
+    "scam": 4594
+  },
+  "untranslated_rows": 0,
+  "conflicting_labels_for_same_english_message": 0,
+  "numbers_preserved_check": "passed_for_every_row",
+  "urls_preserved_check": "passed_for_every_row",
+  "translation_method": "Deterministic template translations authored for recurring source patterns; original English messages copied unchanged.",
+  "label_verification": "Not performed. Source labels preserved.",
+  "origin": "Real-world collection and synthetic status have not been independently verified.",
+  "english_model_training": "Not performed. Original trained models are unchanged inside original_source.zip only."
+}

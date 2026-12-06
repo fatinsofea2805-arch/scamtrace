@@ -1,0 +1,58 @@
+message,category_id,true,predicted,p_scam,correct
+Earn RM300 a day just by liking videos at home. Contact our manager on WhatsApp to get started.,1,Job / Part-Time Job Scam,Job / Part-Time Job Scam,0.704,True
+"Gaji mudah! Kerja part time 2 jam sehari, bayaran harian terus ke akaun. Hantar nama anda ke Telegram kami.",1,Job / Part-Time Job Scam,Job / Part-Time Job Scam,0.996,True
+"Hi, you've been selected as an online assistant for a leading e-commerce firm. Complete 3 tasks to unlock your first payout.",1,Job / Part-Time Job Scam,Job / Part-Time Job Scam,0.972,True
+CIMB Alert: Your account is locked because of a security issue. Confirm your details immediately to unlock it.,2,Banking / Account Scam,Banking / Account Scam,0.998,True
+Kami dapati transaksi luar biasa pada akaun anda. Sila log masuk ke pautan ini untuk menyemak dan mengesahkan.,2,Banking / Account Scam,Banking / Account Scam,1.0,True
+"Maybank2u: your TAC session has expired, re-register your device here to keep using your account.",2,Banking / Account Scam,Banking / Account Scam,0.573,True
+J&T: We could not deliver your item as there was nobody at the address. Reschedule and pay the small redelivery fee.,3,Parcel / Delivery Scam,Parcel / Delivery Scam,1.0,True
+Parcel anda tersekat di pusat kastam. Bayar caj pelepasan untuk teruskan penghantaran.,3,Parcel / Delivery Scam,Parcel / Delivery Scam,0.999,True
+Your order is waiting. Update your delivery preferences within 12 hours or the item will be sent back.,3,Parcel / Delivery Scam,Debt / Fine Scam,0.996,False
+"You're our 1,000,000th visitor! Claim your free Samsung phone before midnight.",4,Prize / Lottery Scam,Legitimate,0.384,False
+"Nombor anda dipilih dalam cabutan bertuah syarikat telekomunikasi. Anda menang wang tunai, sila tuntut segera.",4,Prize / Lottery Scam,Prize / Lottery Scam,1.0,True
+"Lucky customer! You have been selected for a RM5000 shopping voucher, just cover the delivery charge.",4,Prize / Lottery Scam,Prize / Lottery Scam,0.959,True
+Make 5% every day with our trading platform. Hundreds of members are already withdrawing profits.,5,Investment Scam,Legitimate,0.044,False
+"Peluang pelaburan emas digital, modal kecil untung berganda dalam seminggu. Sertai kumpulan WhatsApp kami.",5,Investment Scam,Investment Scam,1.0,True
+"Join our private crypto signals group and double your savings this month, zero risk.",5,Investment Scam,Investment Scam,0.998,True
+"Approved! Instant cash loan RM10,000 no documents needed. Pay the insurance fee to receive your money.",6,Loan Scam,Loan Scam,1.0,True
+"Pinjaman segera tanpa cagaran, lulus 100%. Bayar yuran guaman dahulu untuk pengeluaran dana.",6,Loan Scam,Loan Scam,0.999,True
+We can clear your debts with a special low-rate loan. Send a copy of your IC and bank statement.,6,Loan Scam,Loan Scam,0.872,True
+This is the police. A parcel in your name contained illegal items. Call us now or you will be arrested.,7,Government / Authority Impersonation,Legitimate,0.284,False
+LHDN: kami ada bayaran balik cukai untuk anda. Masukkan maklumat bank anda untuk menerima wang.,7,Government / Authority Impersonation,Payment / Refund Scam,1.0,False
+Notice from the immigration department: your passport has been flagged. Contact the officer on this number immediately.,7,Government / Authority Impersonation,Government / Authority Impersonation,0.999,True
+We were unable to process your latest bill payment. Update your card details to avoid service interruption.,8,Payment / Refund Scam,Payment / Refund Scam,1.0,True
+Anda layak mendapat bayaran balik daripada pembekal. Masukkan nombor kad anda untuk proses pengembalian dana.,8,Payment / Refund Scam,Payment / Refund Scam,0.993,True
+Your account was charged twice by mistake. Submit your card information to get the money back.,8,Payment / Refund Scam,Payment / Refund Scam,0.867,True
+"Hello, is the laptop still for sale? I can pay but please send your bank details and I'll transfer outside the app.",9,Online Shopping Scam,Legitimate,0.276,False
+"Beg tangan original harga runtuh RM99 sahaja! Stok terhad, bayar terus ke akaun kami.",9,Online Shopping Scam,Online Shopping Scam,1.0,True
+"Your Lazada purchase has a problem. To avoid cancellation, continue the checkout through this separate link.",9,Online Shopping Scam,Legitimate,0.265,False
+We have noticed unusual sign-in to your Facebook account. Send your password to our support team to secure it.,10,Account / Identity Verification Scam,Account / Identity Verification Scam,0.998,True
+Sila sahkan nombor kad pengenalan dan kata laluan anda untuk mengekalkan akaun e-mel anda.,10,Account / Identity Verification Scam,Account / Identity Verification Scam,0.999,True
+Your Apple ID is locked. Enter the code you receive by text and your Apple password on this page.,10,Account / Identity Verification Scam,Account / Identity Verification Scam,1.0,True
+"Mum it's me, my phone broke so I'm using a friend's number. Can you pay my hostel fees now? I will explain later.",11,Family / Friend Impersonation,Family / Friend Impersonation,1.0,True
+"Salam ayah, saya kemalangan dan perlukan duit untuk hospital. Tolong masukkan ke akaun kawan saya.",11,Family / Friend Impersonation,Family / Friend Impersonation,1.0,True
+"Hey, this is my new number. Are you free? I need a quick favour with a transfer.",11,Family / Friend Impersonation,Family / Friend Impersonation,0.999,True
+"Help us rebuild homes after the floods. Every donation counts, transfer to this personal account today.",12,Charity / Donation Scam,Charity / Donation Scam,1.0,True
+Sumbangan segera untuk anak yatim yang kebuluran. Salurkan derma anda ke nombor akaun ini.,12,Charity / Donation Scam,Charity / Donation Scam,1.0,True
+"Please donate to save a sick child. Our fund is urgently collecting money, send via e-wallet to this number.",12,Charity / Donation Scam,Family / Friend Impersonation,1.0,False
+Your Celcom number will be cut off today. Update your identity details through this link to stay connected.,13,Mobile / Telco Scam,Mobile / Telco Scam,0.983,True
+"Mata Digi anda akan luput malam ini, tebus hadiah percuma anda sekarang melalui pautan ini.",13,Mobile / Telco Scam,Mobile / Telco Scam,0.997,True
+"Dear subscriber, you qualify for free 5G upgrade. Confirm your SIM details on the website.",13,Mobile / Telco Scam,Mobile / Telco Scam,1.0,True
+Saman trafik anda masih belum dijelaskan. Bayar sekarang untuk elak tindakan mahkamah.,14,Debt / Fine Scam,Debt / Fine Scam,1.0,True
+Your electricity bill is overdue and your power will be cut. Pay immediately using this link.,14,Debt / Fine Scam,Debt / Fine Scam,1.0,True
+Final notice: outstanding fine on your vehicle. Settle online today to avoid additional charges.,14,Debt / Fine Scam,Debt / Fine Scam,1.0,True
+Your Maybank OTP is 482913. It expires in 3 minutes. Never share this code with anyone.,0,Legitimate,Legitimate,0.003,True
+"Hi Sarah, your dental appointment is tomorrow at 10am. Reply to this message if you need to change it.",0,Legitimate,Legitimate,0.292,True
+"Kak, saya dah sampai kat depan rumah. Turun sekarang ya.",0,Legitimate,Legitimate,0.004,True
+Your Shopee order has been shipped and will arrive on Friday. You can track it in the app.,0,Legitimate,Legitimate,0.0,True
+Reminder: electricity bill of RM86.50 is due on the 25th. Pay in the myTNB app or at any counter.,0,Legitimate,Legitimate,0.001,True
+Thanks for dining with us. Your receipt total is RM42.30.,0,Legitimate,Legitimate,0.001,True
+Mesyuarat pasukan ditukar ke jam 3 petang di bilik mesyuarat B.,0,Legitimate,Legitimate,0.001,True
+You've been invited to interview for the accountant position on Monday 9am. Please bring your certificates.,0,Legitimate,Legitimate,0.0,True
+"Your Grab ride is arriving in 2 minutes. Driver: Ahmad, plate WXY 1234.",0,Legitimate,Legitimate,0.0,True
+"Hey, can you send me the notes from yesterday's lecture?",0,Legitimate,Legitimate,0.074,True
+RM250.00 was credited to your account from Aisyah via DuitNow.,0,Legitimate,Legitimate,0.001,True
+Your Digi bill for this month is RM68. Pay via MyDigi app before the 20th.,0,Legitimate,Legitimate,0.011,True
+"Selamat pagi, projek kita dijadualkan siap minggu depan. Sila semak laporan terbaru.",0,Legitimate,Legitimate,0.001,True
+Your package has been delivered to the guardhouse. Please collect it at your convenience.,0,Legitimate,Legitimate,0.0,True
+We have received your payment of RM120 for your insurance policy. Thank you.,0,Legitimate,Legitimate,0.004,True

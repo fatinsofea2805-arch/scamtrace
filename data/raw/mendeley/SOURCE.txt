@@ -1,0 +1,3 @@
+Mishra, S., & Soni, D. (2022). SMS Phishing Dataset for Machine Learning and Pattern Recognition (Version 1) [Data set].
+Mendeley Data. https://doi.org/10.17632/f45bkkt8pr.1  - Licence: CC BY 4.0 (redistributed unchanged with attribution).
+Used by src/prepare_real.py.
